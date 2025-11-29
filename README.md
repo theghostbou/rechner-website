@@ -1,6 +1,6 @@
 # Kostenlose Online Rechner
 
-Dies ist eine Website mit über 50 speziellen Rechnern für den deutschen Markt, ähnlich wie fixrechner.de.
+Dies ist eine Website mit über 50 speziellen Rechnern für den deutschen Markt.
 
 ## Technologien
 
